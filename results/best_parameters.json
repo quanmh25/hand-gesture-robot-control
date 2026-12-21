@@ -1,0 +1,49 @@
+[
+    {
+        "model": "Logistic Regression",
+        "features": "42 features",
+        "parameters": {
+            "classifier__C": 10.0
+        },
+        "validation_f1_macro": 0.9967998989002744
+    },
+    {
+        "model": "Logistic Regression",
+        "features": "52 features",
+        "parameters": {
+            "classifier__C": 0.1
+        },
+        "validation_f1_macro": 0.9971997980993483
+    },
+    {
+        "model": "SVM",
+        "features": "42 features",
+        "parameters": {
+            "classifier__C": 10.0,
+            "classifier__gamma": 0.1
+        },
+        "validation_f1_macro": 0.9978000945557017
+    },
+    {
+        "model": "Random Forest",
+        "features": "42 features",
+        "parameters": {
+            "max_depth": null,
+            "min_samples_leaf": 2,
+            "n_estimators": 200
+        },
+        "validation_f1_macro": 0.9974000975500198
+    },
+    {
+        "model": "MLP",
+        "features": "42 features",
+        "parameters": {
+            "classifier__alpha": 0.001,
+            "classifier__hidden_layer_sizes": [
+                100
+            ],
+            "classifier__learning_rate_init": 0.01
+        },
+        "validation_f1_macro": 0.9980003950044238
+    }
+]

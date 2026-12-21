@@ -1,0 +1,38 @@
+Model,Features,Parameters,Accuracy,F1-macro,Training time (s)
+Logistic Regression,42 features,{'classifier__C': 0.1},0.9966,0.9966000973497225,0.16703176498413086
+Logistic Regression,42 features,{'classifier__C': 1.0},0.9964,0.9963998988493741,0.1781024932861328
+Logistic Regression,42 features,{'classifier__C': 10.0},0.9968,0.9967998989002744,0.23607158660888672
+Logistic Regression,42 features,{'classifier__C': 100.0},0.9966,0.9965999975004477,0.25192809104919434
+Logistic Regression,52 features,{'classifier__C': 0.1},0.9972,0.9971997980993483,0.17186737060546875
+Logistic Regression,52 features,{'classifier__C': 1.0},0.9968,0.9967997984491989,0.18513154983520508
+Logistic Regression,52 features,{'classifier__C': 10.0},0.9968,0.9967994963971686,0.2100234031677246
+Logistic Regression,52 features,{'classifier__C': 100.0},0.9968,0.9967999988005991,0.271989107131958
+SVM,42 features,"{'classifier__C': 0.1, 'classifier__gamma': 'scale'}",0.997,0.9970000966459647,0.7453811168670654
+SVM,42 features,"{'classifier__C': 0.1, 'classifier__gamma': 0.01}",0.997,0.9969998967459146,1.0622429847717285
+SVM,42 features,"{'classifier__C': 0.1, 'classifier__gamma': 0.1}",0.9974,0.9973996989493242,0.8249795436859131
+SVM,42 features,"{'classifier__C': 1.0, 'classifier__gamma': 'scale'}",0.997,0.9969997985997987,0.29770445823669434
+SVM,42 features,"{'classifier__C': 1.0, 'classifier__gamma': 0.01}",0.997,0.9970000966459647,0.3404664993286133
+SVM,42 features,"{'classifier__C': 1.0, 'classifier__gamma': 0.1}",0.9974,0.9974003939086197,0.4815700054168701
+SVM,42 features,"{'classifier__C': 10.0, 'classifier__gamma': 'scale'}",0.9974,0.9974004963495146,0.28673839569091797
+SVM,42 features,"{'classifier__C': 10.0, 'classifier__gamma': 0.01}",0.9976,0.9976003975012949,0.2505481243133545
+SVM,42 features,"{'classifier__C': 10.0, 'classifier__gamma': 0.1}",0.9978,0.9978000945557017,0.4780566692352295
+Random Forest,42 features,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",0.9974,0.9973999970010456,0.8080003261566162
+Random Forest,42 features,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}",0.9972,0.997200098001222,1.4678819179534912
+Random Forest,42 features,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 100}",0.997,0.9970001975000449,0.7447338104248047
+Random Forest,42 features,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 200}",0.9974,0.9974000975500198,1.4269812107086182
+Random Forest,42 features,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 100}",0.9974,0.9973999970010456,0.7723684310913086
+Random Forest,42 features,"{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 200}",0.9972,0.997200098001222,1.4421844482421875
+Random Forest,42 features,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 100}",0.997,0.9970001975000449,0.7382676601409912
+Random Forest,42 features,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 200}",0.9974,0.9974000975500198,1.4318084716796875
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (64,), 'classifier__learning_rate_init': 0.001}",0.9974,0.9974004963495146,4.681639909744263
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (64,), 'classifier__learning_rate_init': 0.01}",0.9966,0.9966012717463506,3.273923397064209
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (100,), 'classifier__learning_rate_init': 0.001}",0.9974,0.9973998981502733,4.674206972122192
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (100,), 'classifier__learning_rate_init': 0.01}",0.997,0.99699959255467,2.3168015480041504
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (128, 64), 'classifier__learning_rate_init': 0.001}",0.9974,0.9974001961030379,11.353203058242798
+MLP,42 features,"{'classifier__alpha': 0.0001, 'classifier__hidden_layer_sizes': (128, 64), 'classifier__learning_rate_init': 0.01}",0.9966,0.9966006960519669,4.924287796020508
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (64,), 'classifier__learning_rate_init': 0.001}",0.9972,0.9972002975994713,4.72599458694458
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (64,), 'classifier__learning_rate_init': 0.01}",0.9974,0.9974005960501419,1.4828646183013916
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (100,), 'classifier__learning_rate_init': 0.001}",0.9974,0.9973998987998239,4.844218015670776
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (100,), 'classifier__learning_rate_init': 0.01}",0.998,0.9980003950044238,1.2639353275299072
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (128, 64), 'classifier__learning_rate_init': 0.001}",0.9966,0.9966019876804004,11.424052000045776
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (128, 64), 'classifier__learning_rate_init': 0.01}",0.9976,0.9976005929574653,6.8795177936553955

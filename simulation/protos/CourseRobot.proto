@@ -1,0 +1,70 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "CourseWheel.proto"
+
+PROTO CourseRobot [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 0 1 0
+  field SFString controller "gesture_robot"
+] {
+  Robot {
+    name "gesture rover"
+    translation IS translation
+    rotation IS rotation
+    controller IS controller
+    children [
+      Pose {
+        translation 0.005 0 0.043
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.13 0.65 0.95
+              roughness 0.45
+              metalness 0
+            }
+            geometry Box { size 0.117 0.077 0.028 }
+          }
+        ]
+      }
+      Pose {
+        translation 0.049 0 0.059
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.96 0.89 0.35
+              roughness 0.4
+              metalness 0
+            }
+            geometry Box { size 0.017 0.053 0.006 }
+          }
+        ]
+      }
+      CourseWheel { anchor 0 0.049 0.027 motorName "left wheel motor" }
+      CourseWheel { anchor 0 -0.049 0.027 motorName "right wheel motor" }
+      BallJoint {
+        jointParameters BallJointParameters { anchor -0.041 0 0.009 }
+        endPoint Solid {
+          name "rear caster"
+          translation -0.041 0 0.009
+          children [
+            Shape {
+              appearance PBRAppearance { baseColor 0.11 0.15 0.18 roughness 0.8 }
+              geometry Sphere { radius 0.009 }
+            }
+          ]
+          boundingObject Sphere { radius 0.009 }
+          physics Physics { density -1 mass 0.006 }
+        }
+      }
+    ]
+    boundingObject Pose {
+      translation 0.005 0 0.043
+      children [ Box { size 0.117 0.077 0.028 } ]
+    }
+    physics Physics {
+      density -1
+      mass 0.16
+      centerOfMass [ -0.014 0 0.034 ]
+    }
+  }
+}

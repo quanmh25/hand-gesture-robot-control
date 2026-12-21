@@ -1,0 +1,19 @@
+Sample index,True label,Predicted label
+31,like,dislike
+509,like,peace
+1144,dislike,like
+1177,dislike,like
+1198,dislike,like
+1906,dislike,like
+2235,one,peace
+2425,one,peace
+2489,one,peace
+2669,one,peace
+2960,one,peace
+3104,peace,dislike
+3183,peace,dislike
+3475,peace,dislike
+3629,peace,one
+3931,peace,one
+3933,peace,one
+4952,stop,peace

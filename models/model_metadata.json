@@ -1,0 +1,23 @@
+{
+    "model": "MLP",
+    "features": "42 features",
+    "engineered": false,
+    "parameters": {
+        "classifier__alpha": 0.001,
+        "classifier__hidden_layer_sizes": [
+            100
+        ],
+        "classifier__learning_rate_init": 0.01
+    },
+    "classes": [
+        "dislike",
+        "like",
+        "one",
+        "peace",
+        "stop"
+    ],
+    "training_samples": 30000,
+    "validation_f1_macro": 0.9980003950044238,
+    "test_accuracy": 0.9964,
+    "test_f1_macro": 0.9964003982499484
+}

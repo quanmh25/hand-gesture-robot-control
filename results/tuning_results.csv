@@ -1,0 +1,6 @@
+Model,Features,Best parameters,Accuracy,F1-macro,Search time (s)
+MLP,42 features,"{'classifier__alpha': 0.001, 'classifier__hidden_layer_sizes': (100,), 'classifier__learning_rate_init': 0.01}",0.998,0.9980003950044238,61.96305289998418
+SVM,42 features,"{'classifier__C': 10.0, 'classifier__gamma': 0.1}",0.9978,0.9978000945557017,6.896062699961476
+Random Forest,42 features,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 200}",0.9974,0.9974000975500198,9.193058200005908
+Logistic Regression,52 features,{'classifier__C': 0.1},0.9972,0.9971997980993483,0.8738623000099324
+Logistic Regression,42 features,{'classifier__C': 10.0},0.9968,0.9967998989002744,0.8637902999762446

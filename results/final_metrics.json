@@ -1,0 +1,15 @@
+{
+    "model": "MLP",
+    "metric": "f1_macro",
+    "split": "test",
+    "value": 0.9964003982499484,
+    "accuracy": 0.9964,
+    "features": "42 features",
+    "parameters": {
+        "classifier__alpha": 0.001,
+        "classifier__hidden_layer_sizes": [
+            100
+        ],
+        "classifier__learning_rate_init": 0.01
+    }
+}

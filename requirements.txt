@@ -1,0 +1,10 @@
+# Укажите все библиотеки проекта с версиями, например:
+numpy==2.3.3
+pandas==3.0.2
+matplotlib==3.10.6
+scikit-learn==1.8.0
+ipykernel==7.2.0
+
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+joblib==1.5.3

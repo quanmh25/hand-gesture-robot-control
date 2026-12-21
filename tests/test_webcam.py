@@ -1,0 +1,25 @@
+import cv2
+
+# Open the default webcam
+cap = cv2.VideoCapture(0)
+
+if not cap.isOpened():
+    raise RuntimeError("Cannot open webcam")
+
+while True:
+    # Capture a frame
+    ret, frame = cap.read()
+
+    if not ret:
+        break
+
+    # Display the frame
+    cv2.imshow("Webcam Test", frame)
+
+    # Press Q to exit
+    if cv2.waitKey(1) & 0xFF == ord("q"):
+        break
+
+# Release resources
+cap.release()
+cv2.destroyAllWindows()

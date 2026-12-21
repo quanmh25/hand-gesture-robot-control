@@ -1,0 +1,20 @@
+#VRML_SIM R2025a utf8
+
+PROTO CourseMarker [
+  field SFVec3f translation 0 0 0
+  field SFColor color 0.15 0.75 0.55
+] {
+  Pose {
+    translation IS translation
+    children [
+      Shape {
+        appearance PBRAppearance {
+          baseColor IS color
+          metalness 0
+          roughness 0.7
+        }
+        geometry Cylinder { radius 0.105 height 0.002 }
+      }
+    ]
+  }
+}
