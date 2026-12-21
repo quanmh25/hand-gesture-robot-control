@@ -6,7 +6,7 @@ A real-time gesture recognition system for controlling a mobile robot in a simul
 
 Developed as a team project for the Machine Learning course at ITMO University (Robotics, Track 2.2 A).
 
-[Watch the video demonstration](https://youtu.be/GHMNYKbLHsQ) · [Technical report](docs/report.pdf) · [Presentation](docs/presentation.pdf) · [Course instructions](instructions/TASK.md) · [Русская версия](#русская-версия)
+[Watch the video demonstration](https://youtu.be/GHMNYKbLHsQ) · [Technical report](docs/report.pdf) · [Presentation](docs/presentation.pdf) · [Course instructions](instructions/TASK.md) 
 
 ## Results at a glance
 
@@ -202,48 +202,3 @@ See [TEAM.md](TEAM.md) for the original project registration and team informatio
 ChatGPT assisted with explanations, code review, interpretation of experiment outputs and technical documentation. The team remains responsible for verifying the implementation and results.
 
 ---
-
-## Русская версия
-
-### Распознавание жестов рук в реальном времени для управления роботом
-
-Проект разработан в рамках курса машинного обучения Университета ИТМО (направление «Робототехника», вариант 2.2 A). Система распознаёт пять статических жестов руки с веб-камеры и передаёт команды мобильному роботу в среде Webots по протоколу UDP.
-
-[Видеодемонстрация](https://youtu.be/GHMNYKbLHsQ) · [Отчёт](docs/report.pdf) · [Презентация](docs/presentation.pdf) · [Задание](instructions/TASK.md)
-
-### Метод и результаты
-
-Используется подвыборка HaGRIDv2 из 35 000 образцов. Каждый образец содержит 42 числовых признака (21 ключевая точка кисти × 2 координаты). Сравнивались логистическая регрессия, SVM, случайный лес и MLP. Итоговая модель MLP выбрана на валидационной выборке до оценки на тестовой.
-
-- Accuracy на тестовой выборке: **99,64%**.
-- F1-macro на тестовой выборке: **0,9964**.
-- 18 неверных предсказаний из 5 000.
-- Средняя задержка обработки одного набора признаков: 0,204 мс.
-
-Приведённые метрики относятся к офлайн-классификации ключевых точек, а не к полной системе с веб-камерой и симулятором. Результаты экспериментов находятся в каталоге [results/](results/).
-
-### Запуск
-
-Установите зависимости из `requirements.txt`, откройте мир `simulation/worlds/obstacle_course.wbt` в Webots и запустите из корня репозитория:
-
-```bash
-python src/realtime_gesture.py
-```
-
-Для воспроизведения экспериментов подготовьте данные согласно [data/README.md](data/README.md) и выполните ноутбуки 01–06. Полный порядок установки, подготовки данных и запуска приведён в англоязычной части выше.
-
-### Команда
-
-Проект выполнен командой **Multilingual**.
-
-| Участник | GitHub | Вклад |
-| --- | --- | --- |
-| Ндлову Сибусисо | [parsnipQ](https://github.com/parsnipQ) | Сравнение моделей машинного обучения, анализ их производительности и оценка результатов. |
-| Май Хоанг Куан | [quanmh25](https://github.com/quanmh25) | Настройка гиперпараметров, финальная оценка моделей, анализ результатов, разработка системы распознавания жестов в реальном времени и интеграция с Webots. |
-| Басиони Абдельсалам Али Абдельсалам | [Basyony1](https://github.com/Basyony1) | Исследовательский анализ данных, изучение распределений, визуализация и анализ характеристик датасета. |
-| Боврджи Тамим Махер Мохаммед | [tameem12300](https://github.com/tameem12300) | Предварительная обработка данных, разработка и извлечение признаков, подготовка данных для обучения моделей. |
-| Као Ван Хиен | [CaoVanHien](https://github.com/CaoVanHien) | Первоначальное исследование структуры и качества данных, создание симуляционной среды мобильного робота в Webots. |
-
-Исходная регистрация команды находится в [TEAM.md](TEAM.md), а документы курса — в каталоге [instructions/](instructions/).
-
-ChatGPT использовался для помощи в изучении материала, проверке логики кода, интерпретации результатов и улучшении документации. Ответственность за проверку кода и результатов остаётся за командой.
